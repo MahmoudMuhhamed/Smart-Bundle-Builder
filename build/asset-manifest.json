@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/Smart-Bundle-Builder/static/css/main.67ee6633.css",
+    "main.js": "/Smart-Bundle-Builder/static/js/main.42cc9eaa.js",
+    "static/media/motherBoard2.jpg": "/Smart-Bundle-Builder/static/media/motherBoard2.c26dbd1fda7cd474f38f.jpg",
+    "static/media/motherBoard1.jpg": "/Smart-Bundle-Builder/static/media/motherBoard1.10886b27a3d621515f55.jpg",
+    "static/media/cpu4.jpg": "/Smart-Bundle-Builder/static/media/cpu4.1b4748e8d0fa862a4519.jpg",
+    "static/media/gpu3.jpg": "/Smart-Bundle-Builder/static/media/gpu3.cf80d13e8f2f43c19d0b.jpg",
+    "static/media/gpu1.jpg": "/Smart-Bundle-Builder/static/media/gpu1.be9b03c51fea29751cc6.jpg",
+    "static/media/ram3.jpeg": "/Smart-Bundle-Builder/static/media/ram3.695007290e3c1cb57d6a.jpeg",
+    "static/media/motherBoard3.jpg": "/Smart-Bundle-Builder/static/media/motherBoard3.756abb7fcc3062213157.jpg",
+    "static/media/gpu2.jpg": "/Smart-Bundle-Builder/static/media/gpu2.4e74fc148e8716d99fb4.jpg",
+    "static/media/cpu1.jpg": "/Smart-Bundle-Builder/static/media/cpu1.1dc72173f927d640675c.jpg",
+    "static/media/motherBoard4.jpg": "/Smart-Bundle-Builder/static/media/motherBoard4.abb87088eb52b3fb1461.jpg",
+    "static/media/ram1.jpg": "/Smart-Bundle-Builder/static/media/ram1.8f28b2fcec0101bfd622.jpg",
+    "static/media/cpu2.jpg": "/Smart-Bundle-Builder/static/media/cpu2.c45be8837ba74051bdf5.jpg",
+    "static/media/ram4.jpg": "/Smart-Bundle-Builder/static/media/ram4.5ff36dd094eccfd8fb73.jpg",
+    "static/media/ram2.jpg": "/Smart-Bundle-Builder/static/media/ram2.3c16bc40e916ad16801e.jpg",
+    "static/media/gpu4.jpg": "/Smart-Bundle-Builder/static/media/gpu4.23e635e79719cf2f05e5.jpg",
+    "static/media/cpu3.jpg": "/Smart-Bundle-Builder/static/media/cpu3.6b46ebf7e26973a6872b.jpg",
+    "index.html": "/Smart-Bundle-Builder/index.html",
+    "main.67ee6633.css.map": "/Smart-Bundle-Builder/static/css/main.67ee6633.css.map",
+    "main.42cc9eaa.js.map": "/Smart-Bundle-Builder/static/js/main.42cc9eaa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.67ee6633.css",
+    "static/js/main.42cc9eaa.js"
+  ]
+}
