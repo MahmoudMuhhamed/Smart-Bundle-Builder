@@ -1,6 +1,7 @@
 {
   "name": "smart-bundle-builder",
   "version": "0.1.0",
+  "homepage": "https://mahmoudmuhhamed.github.io/Smart-Bundle-Builder",
   "private": true,
   "dependencies": {
     "@ant-design/icons": "^6.2.5",
@@ -45,5 +46,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
